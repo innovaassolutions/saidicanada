@@ -59,7 +59,7 @@ export const facilities: Facility[] = [
     province: 'Alberta',
     coordinates: [54.1526, -113.8556],
     tier: 'Tier III',
-    totalPowerMW: 9.9,
+    totalPowerMW: 9,
     pue: 1.12,
     rackCapacity: 600,
     connectivity: ['YEGIX', 'Shaw', 'Telus', 'Bell', 'Zayo'],

@@ -74,7 +74,7 @@ export default function FacilityMap({ facilities, statusLabels, facilityLabels, 
                 <span className="text-warm-gray/70">{facilityLabels.tier}:</span>
                 <span className="font-medium">{facility.tier}</span>
                 <span className="text-warm-gray/70">{facilityLabels.power}:</span>
-                <span className="font-medium">{facility.totalPowerMW} MW</span>
+                <span className="font-medium">{facility.totalPowerMW}MW</span>
                 <span className="text-warm-gray/70">{facilityLabels.pue}:</span>
                 <span className="font-medium">{facility.pue}</span>
               </div>

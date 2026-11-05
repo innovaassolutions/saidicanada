@@ -91,7 +91,7 @@ export default function ColocationConfigurator({ dictionary, pricingData, select
         {/* Additional Power */}
         <div>
           <label className="block text-sm font-medium text-warm-gray mb-2">
-            {dictionary.power}: {selection.additionalPowerKW} kW
+            {dictionary.power}: {selection.additionalPowerKW}kW
           </label>
           <input
             type="range"

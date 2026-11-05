@@ -49,7 +49,7 @@ export default async function LocationsPage({ params }: { params: Promise<{ loca
               <div className="text-sm text-warm-gray">{dict.locations.statsBar.facilities}</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-forest">{totalPower} MW / {totalRacks} Racks</div>
+              <div className="text-2xl font-bold text-forest">{totalPower}MW / {totalRacks} Racks</div>
               <div className="text-sm text-warm-gray">{dict.locations.statsBar.totalCapacity}</div>
             </div>
             <div>

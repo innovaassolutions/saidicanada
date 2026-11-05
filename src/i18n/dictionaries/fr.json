@@ -342,12 +342,12 @@
       "vancouver": "Vancouver, C.-B."
     },
     "pricingData": {
-      "colo-1u": { "name": "Espace rack 1U", "specs": "1U, 0,5 kW inclus" },
-      "colo-2u": { "name": "Espace rack 2U", "specs": "2U, 0,8 kW inclus" },
-      "colo-4u": { "name": "Espace rack 4U", "specs": "4U, 1,2 kW inclus" },
-      "colo-quarter": { "name": "Quart de rack", "specs": "10U, 2,5 kW inclus" },
-      "colo-half": { "name": "Demi-rack", "specs": "20U, 5 kW inclus" },
-      "colo-full": { "name": "Rack complet", "specs": "42U, 10 kW inclus" },
+      "colo-1u": { "name": "Espace rack 1U", "specs": "1U, 0,5kW inclus" },
+      "colo-2u": { "name": "Espace rack 2U", "specs": "2U, 0,8kW inclus" },
+      "colo-4u": { "name": "Espace rack 4U", "specs": "4U, 1,2kW inclus" },
+      "colo-quarter": { "name": "Quart de rack", "specs": "10U, 2,5kW inclus" },
+      "colo-half": { "name": "Demi-rack", "specs": "20U, 5kW inclus" },
+      "colo-full": { "name": "Rack complet", "specs": "42U, 10kW inclus" },
       "bw-100": { "name": "100 Mbps garanti" },
       "bw-1g": { "name": "1 Gbps garanti" },
       "bw-10g": { "name": "10 Gbps garanti" },

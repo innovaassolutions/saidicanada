@@ -71,7 +71,7 @@ export default function FacilityCard({ facility, statusLabels, facilityLabels, f
         </div>
         <div>
           <span className="text-warm-gray/70">{facilityLabels.power}</span>
-          <p className="font-medium text-forest-dark">{facility.totalPowerMW} MW</p>
+          <p className="font-medium text-forest-dark">{facility.totalPowerMW}MW</p>
         </div>
         <div>
           <span className="text-warm-gray/70">{facilityLabels.racks}</span>
