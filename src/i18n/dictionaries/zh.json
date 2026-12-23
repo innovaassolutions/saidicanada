@@ -136,6 +136,17 @@
       "容量规划和性能调优"
     ]
   },
+  "dataCentreOperations": {
+    "label": "我们的服务",
+    "title": "数据中心运营",
+    "description": "",
+    "features": [],
+    "images": {
+      "inside": "SAIDI Canada 设施穹顶内成排的模块化数据中心集装箱",
+      "outside": "SAIDI Canada 穹顶设施外观，侧面配有冷却设备",
+      "serverCloset": "打开的 SAIDI 集装箱，内有服务器机架和顶部冷却管道"
+    }
+  },
   "whySaidi": {
     "label": "SAIDI 的不同",
     "title": "为什么选择 SAIDI Canada",

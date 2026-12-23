@@ -136,6 +136,17 @@
       "Capacity planning and performance tuning"
     ]
   },
+  "dataCentreOperations": {
+    "label": "What We Offer",
+    "title": "Data Centre Operations",
+    "description": "",
+    "features": [],
+    "images": {
+      "inside": "Rows of SAIDI Canada modular data centre containers inside the facility dome",
+      "outside": "Exterior of a SAIDI Canada dome facility with cooling units along its side",
+      "serverCloset": "Open SAIDI container showing server racks and overhead cooling ducts"
+    }
+  },
   "whySaidi": {
     "label": "The SAIDI Difference",
     "title": "Why Choose SAIDI Canada",

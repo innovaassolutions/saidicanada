@@ -136,6 +136,17 @@
       "Planification de la capacité et optimisation des performances"
     ]
   },
+  "dataCentreOperations": {
+    "label": "Ce que nous offrons",
+    "title": "Exploitation de centres de données",
+    "description": "",
+    "features": [],
+    "images": {
+      "inside": "Rangées de conteneurs modulaires de centre de données SAIDI Canada à l'intérieur du dôme",
+      "outside": "Extérieur d'une installation en dôme de SAIDI Canada avec des unités de refroidissement sur le côté",
+      "serverCloset": "Conteneur SAIDI ouvert montrant des baies de serveurs et des conduits de refroidissement"
+    }
+  },
   "whySaidi": {
     "label": "La différence SAIDI",
     "title": "Pourquoi choisir SAIDI Canada",

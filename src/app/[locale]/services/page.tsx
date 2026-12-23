@@ -36,6 +36,7 @@ const serviceKeys = ['colocation', 'cloud', 'managed', 'disaster', 'network', 's
 export default async function ServicesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const dict = await getDictionary(locale as Locale);
+  const ops = dict.dataCentreOperations;
 
   return (
     <>
@@ -71,8 +72,68 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
         </div>
       </section>
 
+      {/* Data Centre Operations */}
+      <section id="data-centre-operations" className="py-24 bg-ivory scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="max-w-3xl mb-12">
+              <span className="text-forest font-semibold text-sm uppercase tracking-wider">{ops.label}</span>
+              <h2 className="text-4xl font-bold text-forest-dark mt-3">{ops.title}</h2>
+              {ops.description && (
+                <p className="text-warm-gray leading-relaxed mt-6">{ops.description}</p>
+              )}
+            </div>
+          </ScrollReveal>
+          <div className="grid md:grid-cols-3 md:grid-rows-2 gap-6">
+            <ScrollReveal className="md:col-span-2 md:row-span-2">
+              <div className="relative h-72 md:h-full md:min-h-[520px] rounded-2xl overflow-hidden">
+                <Image
+                  src="/images/datacenter-operations/datacenter-insideview.jpg"
+                  alt={ops.images.inside}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 66vw"
+                  className="object-cover"
+                />
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={100}>
+              <div className="relative h-60 md:h-full rounded-2xl overflow-hidden">
+                <Image
+                  src="/images/datacenter-operations/datacenter-outsideview.jpg"
+                  alt={ops.images.outside}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={200}>
+              <div className="relative h-60 md:h-full rounded-2xl overflow-hidden">
+                <Image
+                  src="/images/datacenter-operations/datacenter-serverclosetview.jpg"
+                  alt={ops.images.serverCloset}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+              </div>
+            </ScrollReveal>
+          </div>
+          {ops.features.length > 0 && (
+            <div className="grid md:grid-cols-2 gap-5 mt-12">
+              {ops.features.map((item: string, i: number) => (
+                <div key={i} className="flex items-start gap-3">
+                  <CircleCheckBig size={20} className="text-forest mt-0.5 shrink-0" />
+                  <span className="text-warm-gray">{item}</span>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
+
       {/* Managed Services Detail */}
-      <section className="py-24 bg-ivory">
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <ScrollReveal direction="left">
